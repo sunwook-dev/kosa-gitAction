@@ -16,4 +16,9 @@ jobs:
       - name: 여러 명령어 문장 작성
         run: |
           echo "Good"
-          echo "morning"          
+          echo "morning"       
+
+      - name: secret 값 설정
+        run:
+          echo ${{ secrets.MY_NAME}}
+          echo ${{ secrets.MY_HOBBY}}
